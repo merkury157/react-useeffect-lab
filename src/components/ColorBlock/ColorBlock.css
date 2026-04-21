@@ -1,0 +1,33 @@
+.color-block-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.color-block-container h2 {
+  margin: 0;
+}
+
+.color-block {
+  width: 250px;
+  height: 250px;
+  border-radius: 12px;
+  border: 2px solid #333;
+  transition: background-color 0.3s ease;
+}
+
+.color-button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+}
+
+.color-button:hover {
+  opacity: 0.9;
+}
